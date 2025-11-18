@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KalkulatorNapiwkow.MainPage">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+    
+        <Label
+            Text="Kalkulator Napiwków"
+            FontSize="28"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            BackgroundColor="#2196F3"
+            TextColor="White"
+            Padding="20"/>
+  
+        <Label Text="Kwota rachunku:"/>
+        <Entry
+            x:Name="BillEntry"
+            Placeholder="Wpisz kwotę"
+            Keyboard="Numeric"/>
+      
+        <Label Text="Procent napiwku:"/>
+        <Slider
+            x:Name="TipSlider"
+            Minimum="0"
+            Maximum="30"
+            Value="15"
+            ValueChanged="TipSlider_ValueChanged"/>
+        <Label
+            x:Name="TipPercentLabel"
+            Text="15%"
+            FontAttributes="Bold"
+            FontSize="18"/>
+
+        <Button
+            Text="Oblicz napiwek"
+            BackgroundColor="#4CAF50"
+            TextColor="White"
+            MinimumHeightRequest="50"
+            Clicked="CalculateTip"/>
+        <Label
+            x:Name="TipResultLabel"
+            Text=""
+            FontSize="20"
+            FontAttributes="Bold"
+            TextColor="#1976D2"/>
+        <Label
+            x:Name="TotalResultLabel"
+            Text=""
+            FontSize="20"
+            FontAttributes="Bold"
+            TextColor="#1976D2"/>
+  
+        <Button
+            Text="Wyczyść"
+            BackgroundColor="#FF9800"
+            TextColor="White"
+            MinimumHeightRequest="50"
+            Clicked="ClearFields"/>
+    </VerticalStackLayout>
+</ContentPage>
+ 
